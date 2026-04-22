@@ -1,7 +1,8 @@
-## Hi, I'm Shreya Dolas 👋
+## Hi, I'm Shreya Dolas
 
-💼 Aspiring Data Analyst | SQL | Power BI | Excel  
-📊 Turning data into actionable insights  
+Aspiring Data Analyst | SQL | Power BI | Excel  
+Turning data into actionable insights  
+Focused on solving business problems using data-driven insights
 
 ---
 
