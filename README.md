@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Shreya Dolas 👋
 
-<!--
-**shreyadolas/shreyadolas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Data Analyst | SQL | Power BI | Excel
 
-Here are some ideas to get you started:
+I am an aspiring Data Analyst with hands-on experience in analyzing business datasets and building interactive dashboards.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔹 Skills
+- SQL, Python
+- Power BI, Excel
+- Data Cleaning & EDA
+- Data Visualization
+
+---
+
+### 📊 Projects
+
+#### Sales Analytics Dashboard (Northwind)
+- Built KPI dashboard (1.27M sales, 830 orders)
+🔗 https://github.com/shreyadolas/sales-analytics-powerbi-dashboard
+
+#### Movie Rental Analysis (Sakila)
+- Analyzed 16K+ rental transactions
+🔗 https://github.com/shreyadolas/movie-rental-analysis
+
+---
+
+### 📫 Contact
+Email: shreyadolas000@gmail.com
