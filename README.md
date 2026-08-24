@@ -50,11 +50,13 @@ Focused on solving business problems using data-driven insights
 
 ---
 
-👥 **Customer Segmentation**
+👥 **Customer Segmentation Dashboard**
 
-- Customer segmentation project using data analysis and clustering techniques
-- Analyzed customer behavior and identified meaningful customer groups
-- Used data-driven insights to understand different customer segments
+- Built an interactive dashboard to segment customers using **RFM analysis**
+- Analyzed **Recency, Frequency, and Monetary** customer behavior
+- Identified customer groups such as **High-Value, Loyal, At-Risk, New, and Low-Value customers**
+- Included KPIs, customer segment distribution, and revenue analysis
+- Built using **Python, Pandas, Streamlit, and Plotly**
 - 🔗 https://github.com/shreyadolas/customer-segmentation
 
 ---
