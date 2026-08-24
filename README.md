@@ -39,5 +39,27 @@ Focused on solving business problems using data-driven insights
 
 ---
 
+---
+
+🤖 **Mini AI-Powered EDA Report**
+
+- Built an interactive web application for Exploratory Data Analysis (EDA)
+- Upload CSV datasets and explore dataset structure, missing values, duplicates, and summary statistics
+- Includes correlation heatmaps and distribution visualizations
+- Integrated AI-powered Pandas code generation using Google Gemini API
+- 🛠️ Built using Python, Streamlit, Pandas, Matplotlib, Seaborn, and Google Gemini API
+- 🔗 https://github.com/shreyadolas/mini-eda
+
+---
+
+👥 **Customer Segmentation**
+
+- Customer segmentation project using data analysis and clustering techniques
+- Analyzed customer behavior and identified meaningful customer groups
+- Used data-driven insights to understand different customer segments
+- 🔗 https://github.com/shreyadolas/customer-segmentation
+
+---
+
 ### 🔹 Contact
 📧 shreyadolas000@gmail.com
