@@ -39,8 +39,6 @@ Focused on solving business problems using data-driven insights
 
 ---
 
----
-
 🤖 **Mini AI-Powered EDA Report**
 
 - Built an interactive web application for Exploratory Data Analysis (EDA)
